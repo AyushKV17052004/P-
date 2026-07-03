@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "ytmzpv4gm",
+    "createdAt": "2026-06-26T19:58:22.662Z",
+    "leadId": "0klpnz0m0",
+    "type": "note",
+    "description": "Discovered lead via company website inquiry form. Interested in our enterprise license pricing.",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "r06szq43e",
+    "createdAt": "2026-06-27T19:58:22.664Z",
+    "leadId": "tlal3hs7w",
+    "type": "call",
+    "description": "Spoke with Eleanor. She explained they are currently reviewing their CRM budget. Scheduled a proposal follow-up.",
+    "createdBy": "spk69c3rl"
+  },
+  {
+    "_id": "jp4gw623k",
+    "createdAt": "2026-06-28T19:58:22.665Z",
+    "leadId": "tlal3hs7w",
+    "type": "email",
+    "description": "Sent email: \"CRM Capabilities Brochure & Quote Options\" outlining our core deployment pricing.",
+    "createdBy": "spk69c3rl"
+  },
+  {
+    "_id": "0hfv5lomb",
+    "createdAt": "2026-06-29T19:58:22.666Z",
+    "leadId": "ioxyq3owa",
+    "type": "meeting",
+    "description": "Met Bruce at Wayne Tower. Provided hands-on demo of the role-based dashboard. He was highly impressed with security.",
+    "createdBy": "spk69c3rl"
+  },
+  {
+    "_id": "5pzjmmsi1",
+    "createdAt": "2026-06-28T19:58:22.667Z",
+    "leadId": "8pqphm964",
+    "type": "call",
+    "description": "Discussed custom export dashboard features. Diana wants integration with EU supply routes. Negotiating price structure.",
+    "createdBy": "gthgcs4z7"
+  },
+  {
+    "_id": "6iuwpc6tr",
+    "createdAt": "2026-06-30T19:58:22.669Z",
+    "leadId": "qvbzzebgl",
+    "type": "meeting",
+    "description": "Dinner meeting with Tony. Signed agreement. Closing deal for full workspace hosting. Payment received, marked as WON.",
+    "createdBy": "nrgqumpbw"
+  },
+  {
+    "_id": "s8vlyksuw",
+    "createdAt": "2026-06-29T19:58:22.669Z",
+    "leadId": "4mbq1sd86",
+    "type": "note",
+    "description": "Client demanded absolute database ownership and access logs. Deal failed during contract terms negotiations. Marked LOST.",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "df49j6zj5",
+    "createdAt": "2026-06-30T19:58:22.670Z",
+    "leadId": "f0nkf75qd",
+    "type": "call",
+    "description": "Introduction call with Clark Kent. Setting up follow-up proposal for Daily Planet newsroom subscription.",
+    "createdBy": "spk69c3rl"
+  }
+]

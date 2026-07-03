@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "nrgqumpbw",
+    "createdAt": "2026-07-01T19:58:22.648Z",
+    "name": "Sarah Connor (Admin)",
+    "email": "admin@crm.com",
+    "password": "$2a$10$NPOQ1xYW3Ypry4Rs/xQ98OIYJUDr24GeZ6fIlRG.OPljypHH5dRrK",
+    "role": "admin"
+  },
+  {
+    "_id": "8cozygb5i",
+    "createdAt": "2026-07-01T19:58:22.650Z",
+    "name": "Michael Scott (Manager)",
+    "email": "manager@crm.com",
+    "password": "$2a$10$NPOQ1xYW3Ypry4Rs/xQ98OYV1u6LWtTtWcERHb0AlQJ.5i2P0ULuK",
+    "role": "manager"
+  },
+  {
+    "_id": "spk69c3rl",
+    "createdAt": "2026-07-01T19:58:22.651Z",
+    "name": "Alice Johnson (Rep)",
+    "email": "alice@crm.com",
+    "password": "$2a$10$NPOQ1xYW3Ypry4Rs/xQ98OcaotGEz9fiujxwjrM8OWbTp2qR3FAr6",
+    "role": "rep"
+  },
+  {
+    "_id": "gthgcs4z7",
+    "createdAt": "2026-07-01T19:58:22.652Z",
+    "name": "Bob Smith (Rep)",
+    "email": "bob@crm.com",
+    "password": "$2a$10$NPOQ1xYW3Ypry4Rs/xQ98OcaotGEz9fiujxwjrM8OWbTp2qR3FAr6",
+    "role": "rep"
+  }
+]

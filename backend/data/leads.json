@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "0klpnz0m0",
+    "createdAt": "2026-07-01T19:58:22.653Z",
+    "name": "John Miller",
+    "company": "Acme Corporation",
+    "email": "jmiller@acme.com",
+    "phone": "+1-555-0199",
+    "value": 12000,
+    "stage": "new",
+    "assignedTo": "spk69c3rl",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "tlal3hs7w",
+    "createdAt": "2026-07-01T19:58:22.654Z",
+    "name": "Eleanor Vance",
+    "company": "Initech Software",
+    "email": "evance@initech.com",
+    "phone": "+1-555-0144",
+    "value": 25000,
+    "stage": "contacted",
+    "assignedTo": "spk69c3rl",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "ioxyq3owa",
+    "createdAt": "2026-07-01T19:58:22.654Z",
+    "name": "Bruce Wayne",
+    "company": "Wayne Enterprises",
+    "email": "bruce@waynecorp.com",
+    "phone": "+1-500-BATMAN",
+    "value": 150000,
+    "stage": "proposal",
+    "assignedTo": "spk69c3rl",
+    "createdBy": "nrgqumpbw"
+  },
+  {
+    "_id": "8pqphm964",
+    "createdAt": "2026-07-01T19:58:22.656Z",
+    "name": "Diana Prince",
+    "company": "Themyscira Exports",
+    "email": "diana@themyscira.org",
+    "phone": "+1-555-0191",
+    "value": 75000,
+    "stage": "negotiation",
+    "assignedTo": "gthgcs4z7",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "qvbzzebgl",
+    "createdAt": "2026-07-01T19:58:22.657Z",
+    "name": "Tony Stark",
+    "company": "Stark Industries",
+    "email": "tony@stark.com",
+    "phone": "+1-555-1970",
+    "value": 500000,
+    "stage": "won",
+    "assignedTo": "gthgcs4z7",
+    "createdBy": "nrgqumpbw"
+  },
+  {
+    "_id": "4mbq1sd86",
+    "createdAt": "2026-07-01T19:58:22.657Z",
+    "name": "Lex Luthor",
+    "company": "LexCorp",
+    "email": "lex@lexcorp.com",
+    "phone": "+1-555-0666",
+    "value": 80000,
+    "stage": "lost",
+    "assignedTo": "gthgcs4z7",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "vwy0xyxtx",
+    "createdAt": "2026-07-01T19:58:22.659Z",
+    "name": "Peter Parker",
+    "company": "Daily Bugle Media",
+    "email": "pparker@bugle.com",
+    "phone": "+1-555-0818",
+    "value": 4500,
+    "stage": "new",
+    "assignedTo": "gthgcs4z7",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "f0nkf75qd",
+    "createdAt": "2026-07-01T19:58:22.660Z",
+    "name": "Clark Kent",
+    "company": "Daily Planet",
+    "email": "ckent@dailyplanet.com",
+    "phone": "+1-555-1938",
+    "value": 9500,
+    "stage": "contacted",
+    "assignedTo": "spk69c3rl",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "efvcankug",
+    "createdAt": "2026-07-01T19:58:22.661Z",
+    "name": "Hal Jordan",
+    "company": "Ferris Aircraft",
+    "email": "hjordan@ferris.com",
+    "phone": "+1-555-0281",
+    "value": 38000,
+    "stage": "proposal",
+    "assignedTo": "8cozygb5i",
+    "createdBy": "8cozygb5i"
+  },
+  {
+    "_id": "mxvs5irzv",
+    "createdAt": "2026-07-01T19:58:22.661Z",
+    "name": "Barry Allen",
+    "company": "Central City Labs",
+    "email": "ballen@cclabs.gov",
+    "phone": "+1-555-0012",
+    "value": 18500,
+    "stage": "won",
+    "assignedTo": "spk69c3rl",
+    "createdBy": "8cozygb5i"
+  }
+]
